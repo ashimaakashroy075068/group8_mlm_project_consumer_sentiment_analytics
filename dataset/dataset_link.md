@@ -47,12 +47,38 @@ https://drive.google.com/file/d/1mpwkCIEAfcUWejccBZuDCheiIlJ73Z3R/view?usp=drive
 
 1mpwkCIEAfcUWejccBZuDCheiIlJ73Z3R
 
+
 ## Accessibility
 
 - Intended Access Level: Anyone with the link
 - Intended Permission: Viewer
 - Download Method: Python gdown library
-- Accessibility Validation: Pending
+- Accessibility Validation: Passed
+- Validation Date: 17 December 2026
+- Validation Environment: Google Colab
+
+## Dataset Validation Results
+
+| Validation Criterion | Primary CSV | Reference DTA |
+|---|---|---|
+| Download Successful | Yes | Yes |
+| Expected Size (Bytes) | 124564828 | 88400133 |
+| Actual Size (Bytes) | 124564828 | 88400133 |
+| Number of Variables | 112 | 112 |
+| File Size Verified | True | True |
+| Python Compatibility | Passed | Passed |
+
+Both datasets were successfully downloaded and
+read using Python in Google Colab.
+
+All dataset accessibility tests passed.
+
+The original dataset files will be retained without
+modification throughout the project lifecycle.
+
+File-size validation confirms matching file sizes.
+Detailed schema and metadata validation will be
+performed during Phase 2.
 
 ## Usage
 
