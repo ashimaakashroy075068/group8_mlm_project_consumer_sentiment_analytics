@@ -15,37 +15,44 @@ https://www.kaggle.com/datasets/jamesbailey0/michigan-consumer-surveys-microdata
 
 ## Google Drive Dataset Folder
 
-[INSERT DATASET FOLDER LINK]
+https://drive.google.com/drive/folders/1Xu_w_Fyr_qoiJ6GeFF1JfPlFJITY2a3x?usp=sharing
 
 ## Primary Dataset
 
-File: Michigan Consumer Surveys Microdata Raw.csv
+- File: Michigan Consumer Surveys Microdata Raw.csv
+- Format: CSV
+- Expected Size: 124,564,828 bytes
+- Purpose: Primary dataset for both MLM projects
 
-Size: 124,564,828 bytes
+### Google Drive Link
 
-Google Drive Link:
-[INSERT CSV SHARING LINK]
+https://drive.google.com/file/d/1UsgYfo5TFyK6kZTifefG6BHb6KJ_YbNt/view?usp=drive_link
 
-Google Drive File ID:
-[INSERT CSV FILE ID]
+### Google Drive File ID
+
+1UsgYfo5TFyK6kZTifefG6BHb6KJ_YbNt
 
 ## Reference Dataset
 
-File: MichiganMicrodata.dta
+- File: MichiganMicrodata.dta
+- Format: Stata
+- Expected Size: 88,400,133 bytes
+- Purpose: Variable metadata and data dictionary preparation
 
-Size: 88,400,133 bytes
+### Google Drive Link
 
-Google Drive Link:
-[INSERT DTA SHARING LINK]
+https://drive.google.com/file/d/1mpwkCIEAfcUWejccBZuDCheiIlJ73Z3R/view?usp=drive_link
 
-Google Drive File ID:
-[INSERT DTA FILE ID]
+### Google Drive File ID
+
+1mpwkCIEAfcUWejccBZuDCheiIlJ73Z3R
 
 ## Accessibility
 
-- Access Level: Anyone with the link
-- Permission: Viewer
-- Original dataset files retained without modification
+- Intended Access Level: Anyone with the link
+- Intended Permission: Viewer
+- Download Method: Python gdown library
+- Accessibility Validation: Pending
 
 ## Usage
 
@@ -55,3 +62,7 @@ and standardized sampling.
 
 The original dataset files are hosted externally and
 are not committed directly to GitHub.
+
+The CSV file will serve as the primary analytical
+dataset, while the Stata file will support metadata
+inspection and data dictionary preparation.
