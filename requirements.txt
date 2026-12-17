@@ -1,1 +1,13 @@
 
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+scikit-learn
+xgboost
+statsmodels
+factor-analyzer
+psutil
+joblib
+openpyxl
