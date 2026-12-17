@@ -12,3 +12,4 @@ psutil
 joblib
 openpyxl
 gdown
+pyreadstat
