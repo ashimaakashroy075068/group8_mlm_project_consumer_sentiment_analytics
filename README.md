@@ -127,8 +127,7 @@ Both projects will utilize the same reproducible samples.
 - Ensemble Evaluation
 - Computational Performance
 
-Regression objectives and appropriate evaluation metrics
-will be finalized during dataset and target selection.
+Classification predicts durable-goods purchasing attitudes (DUR), while regression estimates respondent-level consumer sentiment (ICS). Regression performance is evaluated using MAE, MSE, RMSE, R-squared and cross-validation.
 
 ---
 
