@@ -46,8 +46,6 @@ R-squared and cross-validation performance.
 - Execution Time
 - Memory Consumption
 
-Regression tasks and their evaluation metrics will be
-specified after selecting suitable outcome variables.
 
 ### Final Deliverable
 
