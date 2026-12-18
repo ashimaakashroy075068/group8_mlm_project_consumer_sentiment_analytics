@@ -5,9 +5,14 @@
 
 ### Objective
 
-Develop and evaluate supervised learning models using
-Michigan Consumer Surveys Microdata to support
-managerial decision-making.
+The classification task predicts durable-goods
+purchasing attitudes (DUR).
+
+The regression task estimates respondent-level
+consumer sentiment (ICS).
+
+Regression evaluation uses MAE, MSE, RMSE,
+R-squared and cross-validation performance.
 
 ### Methodology
 
@@ -50,4 +55,4 @@ mlm26_proj2_068_083_113_116.ipynb
 
 ### Status
 
-Under Development
+Completed
