@@ -58,7 +58,7 @@ https://www.kaggle.com/datasets/jamesbailey0/michigan-consumer-surveys-microdata
 | Kartik | 83 | 5001 |
 | Yash | 113 | 5001 |
 | Aanchal | 116 | 5001 |
-| Combined Group | Derived Group Seed | 20004 |
+| Combined Group | 6883113116 | 20004 |
 
 The combined sample size represents the number of records
 before data cleaning and duplicate assessment.
@@ -153,13 +153,9 @@ will be finalized during dataset and target selection.
     group8_mlm_project_consumer_sentiment_analytics/
     |
     |-- dataset/
-    |-- utils/
+    |-- documentation/
     |-- project_1_unsupervised_learning/
     |-- project_2_supervised_learning/
-    |-- documentation/
-    |-- outputs/
-    |   |-- project_1/
-    |   |-- project_2/
     |-- README.md
     |-- requirements.txt
     |-- .gitignore
